@@ -1,4 +1,4 @@
-"""One Packet, One Genius Upgrade — entry generator.
+"""One Packet, One Genius Upgrade — entry generator (v3).
 
 SPDX-License-Identifier: MIT
 
@@ -12,19 +12,19 @@ import os
 import sys
 
 # Why this upgrade works:
-# A restaurant bowl announces itself before the first bite: hot oil
-# bloomed with sliced garlic turns golden and nutty in under a minute,
-# and poured over the finished noodles it hisses, releases a wave of
-# toasted-garlic aroma, and leaves a thin sheen of fragrant oil on the
-# broth. The garlic crisps instead of boiling soft, so every spoonful
-# carries crunch and perfume, and the broth gains a roasted depth that
-# the seasoning packet alone never reaches. One small pan, thirty
-# seconds, no extra packet — and the whole bowl smells like a night
-# market stall.
+# A spoonful of peanut butter is the cheapest restaurant trick in the
+# pantry. Whisked into the steaming broth it melts completely, and the
+# fat and roasted peanut solids do three jobs at once: they thicken
+# the broth so it coats instead of sliding off, they round the sharp
+# salt of the seasoning packet into a warm, satay-like depth, and they
+# release a toasted, nutty aroma the moment the spoon hits the bowl.
+# Nothing else is added, nothing is cooked separately, and the noodles
+# come out glossy, clinging, and tasting like a street-stall satay
+# broth built from a single jar in the cupboard.
 SENTENCE = (
-    "Fry sliced garlic in smoking-hot oil until golden, then pour it "
-    "hissing over the finished bowl, and the broth turns fragrant, "
-    "nutty, and rich while the garlic stays crisp."
+    "Whisk a spoonful of peanut butter into the hot broth until it "
+    "melts silk-smooth, and the packet turns into a creamy, nutty, "
+    "satay-scented bowl that coats every noodle in gloss."
 )
 
 
