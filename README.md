@@ -1,27 +1,32 @@
-[![One Packet, One Genius Upgrade](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
-[![Rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/sun-justin/one-packet-20261208/rank.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
-[![Reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/sun-justin/one-packet-20261208/reward.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+# The Golden Garlic Sizzle
 
-# One Packet, One Genius Upgrade — The Silky Egg Swirl
+[![make.fun · u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/sun-justin/one-packet-20261208/rank.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/sun-justin/one-packet-20261208/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
 
-> Crack an egg into the last minute of simmering and swirl it into silk, and the broth turns glossy, rich, and restaurant-smooth while the noodles stay springy.
+[The Golden Garlic Sizzle](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8) — fry sliced garlic in smoking-hot oil until golden, pour it hissing over the finished bowl, and the broth turns fragrant, nutty, and rich while the garlic stays crisp.
+
+> Fry sliced garlic in smoking-hot oil until golden, then pour it hissing over the finished bowl, and the broth turns fragrant, nutty, and rich while the garlic stays crisp.
 
 ## The upgrade
 
-One egg, cracked straight into the pot in the last minute of simmering and
-swirled into silk. The egg ribbons thicken the broth just enough to make it
-glossy and rich, coat each noodle, and add a soft, restaurant-smooth body —
-no extra packet, no extra pan, no extra cost.
+One small pan, thirty seconds: sliced garlic bloomed in smoking-hot oil
+until golden, then poured hissing over the finished bowl. The hot oil
+carries toasted-garlic aroma through the whole kitchen, the broth gains a
+roasted, nutty depth the seasoning packet alone never reaches, and the
+garlic crisps instead of boiling soft — crunch and perfume in every
+spoonful.
 
 ## Why this upgrade works
 
-Timing is the whole trick. Dropping the egg in early would boil it hard and
-turn it rubbery, but in the final minute the simmer is gentle, so the egg
-sets slowly into soft ribbons instead of a tough clump. Swirling as you pour
-stretches it into silk that thickens the broth just enough to make it glossy
-and rich, and because the noodles only cook for one more minute after that,
-they keep their bite. It is the cheapest possible upgrade — one egg, no extra
-equipment — and it changes the texture of the whole bowl.
+Boiling garlic in the broth would soften it and mute it, but blooming it
+in hot oil does the opposite: the oil extracts the garlic's aroma and
+carries it into every strand, the high heat crisps the slices golden
+instead of turning them soggy, and the sizzle on contact releases a wave
+of fragrance before the first bite. It is the same tempering trick street
+vendors and ramen shops use to finish a bowl — one clove, one spoon of
+oil, no extra packet — and it changes the smell, the taste, and the
+texture of the whole bowl at once.
 
 ## How to run
 

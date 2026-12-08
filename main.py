@@ -1,5 +1,7 @@
 """One Packet, One Genius Upgrade — entry generator.
 
+SPDX-License-Identifier: MIT
+
 Writes a single vivid sentence (1-180 chars) naming one concrete,
 kitchen-tested upgrade that turns a packet of instant noodles into a
 restaurant-class bowl, to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR).
@@ -10,17 +12,19 @@ import os
 import sys
 
 # Why this upgrade works:
-# An egg dropped into a hard boil turns rubbery and clouds the broth,
-# but in the last minute the simmer is gentle enough that the residual
-# heat sets the egg slowly. A steady swirl pulls it into thin silk
-# ribbons instead of one clump, and those ribbons thicken the broth just
-# enough to turn it glossy and coat every noodle — the noodles themselves
-# only spend a minute in the pot after the egg goes in, so they stay
-# springy instead of going soft. One egg, no extra pan, no extra cost.
+# A restaurant bowl announces itself before the first bite: hot oil
+# bloomed with sliced garlic turns golden and nutty in under a minute,
+# and poured over the finished noodles it hisses, releases a wave of
+# toasted-garlic aroma, and leaves a thin sheen of fragrant oil on the
+# broth. The garlic crisps instead of boiling soft, so every spoonful
+# carries crunch and perfume, and the broth gains a roasted depth that
+# the seasoning packet alone never reaches. One small pan, thirty
+# seconds, no extra packet — and the whole bowl smells like a night
+# market stall.
 SENTENCE = (
-    "Crack an egg into the last minute of simmering and swirl it into silk, "
-    "and the broth turns glossy, rich, and restaurant-smooth while the "
-    "noodles stay springy."
+    "Fry sliced garlic in smoking-hot oil until golden, then pour it "
+    "hissing over the finished bowl, and the broth turns fragrant, "
+    "nutty, and rich while the garlic stays crisp."
 )
 
 
